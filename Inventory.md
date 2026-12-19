@@ -3,3 +3,5 @@ Laptop
 Monitor
 Keyboard
 Mouse
+Printer
+Network Switch
